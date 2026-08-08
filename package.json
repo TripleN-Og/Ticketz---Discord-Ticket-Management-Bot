@@ -1,0 +1,13 @@
+{
+  "name": "Ticket-Bot-By-TripleN",
+  "version": "1.0.0",
+  "description": "Discord ticket bot Build with discord.js &  Components V2",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.18.0",
+    "dotenv": "^16.4.5"
+  }
+}
